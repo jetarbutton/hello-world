@@ -13,3 +13,8 @@ npm run dev      # start the dev server, then open the URL it prints
 npm run build    # type-check and build to dist/
 npm run preview  # serve the production build locally
 ```
+
+## Deployment
+
+Every push to `master` builds the page and deploys it to GitHub Pages at
+<https://jetarbutton.github.io/hello-world/>.
